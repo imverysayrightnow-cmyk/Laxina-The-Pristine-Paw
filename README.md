@@ -1,1 +1,1 @@
-# Laxina-The-Pristine-Paw
+# Laxina-The-Pristine-Pa
